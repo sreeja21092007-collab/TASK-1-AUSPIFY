@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System — Auspify Task 1",
+  "description": "Complete Java 17 console-based Student Management System for Auspify Internship Task 1, featuring source code, live interactive terminal simulator, automated test runner, GitHub README, and viva guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
